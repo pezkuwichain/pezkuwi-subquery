@@ -33,3 +33,6 @@ secrets/
 .data/
 project.yaml
 .env.zagros
+
+# yarn rewrites this on every install; tracked, it blocks the host deploy pull
+.yarn/install-state.gz
