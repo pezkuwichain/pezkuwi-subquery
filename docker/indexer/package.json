@@ -33,6 +33,10 @@
     "vm2": "3.12.2",
     "@nestjs/platform-express": {
       "multer": "2.5.0"
-    }
+    },
+    "@subql/node-core": {
+      "tar": "8.0.4"
+    },
+    "ws": "8.23.1"
   }
 }
